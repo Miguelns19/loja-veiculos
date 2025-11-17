@@ -1,4 +1,3 @@
-
 import mysql from 'mysql2/promise';
 import { db_config } from "../config/config.js";
 
